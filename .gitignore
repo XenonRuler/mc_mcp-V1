@@ -1,0 +1,31 @@
+# Private local configuration, Minecraft client, saves and undo records
+/mc_mcp.local.json
+/instance/
+/runtime/
+/work/
+/.minecraft/
+**/saves/
+**/logs/
+**/crash-reports/
+**/world/
+*.log
+*.pending
+*.tmp
+.env
+.env.*
+*.local.json
+
+# Local tools
+__pycache__/
+*.py[cod]
+*.class
+.venv/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# The only binary distributed with the source is the project mod.
+*.jar
+!/mc_mcp-1.0.0+1.21.11.jar
+*.zip
